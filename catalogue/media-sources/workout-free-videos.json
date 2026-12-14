@@ -1,0 +1,1673 @@
+{
+  "schema_version": 1,
+  "source": {
+    "name": "Workout Free Videos",
+    "repository": "namnq/workout-free-videos",
+    "repository_url": "https://github.com/namnq/workout-free-videos",
+    "version": "v2.0.0",
+    "demo_url": "https://galaxy-fitness.com/",
+    "data_url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/data/exercises.json",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/namnq/workout-free-videos/blob/v2.0.0/LICENSE",
+    "license_note": "The repository declares the dataset and videos as CC0-1.0/public domain. The source's rights and any third-party likeness/privacy permissions have not been independently verified.",
+    "collected_on": "2026-12-14"
+  },
+  "media_policy": {
+    "videos_copied_into_this_repository": false,
+    "playback": "Remote MP4 references pinned to v2.0.0; download and self-host later if needed.",
+    "format": "MP4 H.264",
+    "resolution": "1280x720",
+    "typical_duration_seconds": "4-8",
+    "attribution_required_by_cc0": false
+  },
+  "exercise_count": 57,
+  "exercises": [
+    {
+      "source_id": "c01",
+      "slug": "dumbbell-bench-press",
+      "name_en": "Dumbbell Bench Press",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "region": "upper",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "level": "beginner",
+      "type": "compound",
+      "cues_en": [
+        "Press from mid-chest with wrists stacked over elbows",
+        "Keep shoulder blades pinned to the bench",
+        "Lower for two seconds, press without bouncing"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/dumbbell-bench-press.mp4",
+        "path": "media/video/dumbbell-bench-press.mp4",
+        "bytes": 535961,
+        "sha256": "4a672966883d6720d51e95463ea0d2ea3f21aa4446ce3577dfd51e223f176dc9",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 7.5
+      }
+    },
+    {
+      "source_id": "c02",
+      "slug": "incline-bench-press",
+      "name_en": "Incline Bench Press",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "shoulders",
+        "triceps"
+      ],
+      "region": "upper",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Set the bench to 30-45 degrees",
+        "Touch the bar to the upper chest",
+        "Drive the bar up and slightly back"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/incline-bench-press.mp4",
+        "path": "media/video/incline-bench-press.mp4",
+        "bytes": 491230,
+        "sha256": "862c4522582458244eaf207eb931fbd5e4f237f41f9f4842be80e11b667d85b4",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "c03",
+      "slug": "exercise-ball-dumbbell-bench-press",
+      "name_en": "Stability Ball Dumbbell Press",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "abs",
+        "triceps"
+      ],
+      "region": "upper",
+      "equipment": [
+        "dumbbell",
+        "ball"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Rest head and upper back on the ball, hips level",
+        "Squeeze glutes to keep a flat bridge",
+        "Press dumbbells up over the chest"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/exercise-ball-dumbbell-bench-press.mp4",
+        "path": "media/video/exercise-ball-dumbbell-bench-press.mp4",
+        "bytes": 590257,
+        "sha256": "ea22859352c10c6d9eb9de31986dafd46989e15023e0faa5fb0aebae65abc1b1",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "c04",
+      "slug": "chest-dip",
+      "name_en": "Chest Dip",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "region": "upper",
+      "equipment": [
+        "dipBars"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Lean the torso slightly forward",
+        "Lower until shoulders are just below elbows",
+        "Press up without locking out hard"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/chest-dip.mp4",
+        "path": "media/video/chest-dip.mp4",
+        "bytes": 503569,
+        "sha256": "0996d992fec2fd8cb5ca48155a78118d72bc0dbec3cdd59a60a531faf5f303fd",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 7.7
+      }
+    },
+    {
+      "source_id": "s01",
+      "slug": "military-press",
+      "name_en": "Overhead Press",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps",
+        "traps"
+      ],
+      "region": "upper",
+      "equipment": [
+        "barbell"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Brace abs and squeeze glutes before each rep",
+        "Press in a straight line past the face",
+        "Finish with biceps beside the ears"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/military-press.mp4",
+        "path": "media/video/military-press.mp4",
+        "bytes": 570359,
+        "sha256": "58ea0205a5fa98cd3d5ecb9dc5f1d8ec198a7b5336b505918a0ae4f7df3d1320",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "s02",
+      "slug": "dumbbell-lateral-raise",
+      "name_en": "Dumbbell Lateral Raise",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "traps"
+      ],
+      "region": "upper",
+      "equipment": [
+        "dumbbell"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Soft bend in the elbows",
+        "Raise to shoulder height, lead with the elbows",
+        "Lower slowly, no swinging"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/dumbbell-lateral-raise.mp4",
+        "path": "media/video/dumbbell-lateral-raise.mp4",
+        "bytes": 317798,
+        "sha256": "a9add5a9e8d0aaa4b5667bc11e3422c802a3a35942011de18cfd04b37d1f3e18",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 6.8
+      }
+    },
+    {
+      "source_id": "s03",
+      "slug": "bent-over-low-pulley-rear-delt-fly",
+      "name_en": "Cable Rear Delt Fly",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upperBack"
+      ],
+      "region": "upper",
+      "equipment": [
+        "cable"
+      ],
+      "level": "intermediate",
+      "type": "isolation",
+      "cues_en": [
+        "Hinge forward with a flat back",
+        "Sweep arms wide in an arc",
+        "Pause when hands reach shoulder line"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/bent-over-low-pulley-rear-delt-fly.mp4",
+        "path": "media/video/bent-over-low-pulley-rear-delt-fly.mp4",
+        "bytes": 630185,
+        "sha256": "70a0424e11f617fec9e10404f009c600210b77168f5a46a0db5f3f91262bf3dd",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "t01",
+      "slug": "close-grip-bench-press",
+      "name_en": "Close-Grip Bench Press",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest"
+      ],
+      "region": "upper",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Hands shoulder-width apart",
+        "Keep elbows tucked close to the body",
+        "Touch the lower chest, press to lockout"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/close-grip-bench-press.mp4",
+        "path": "media/video/close-grip-bench-press.mp4",
+        "bytes": 544845,
+        "sha256": "8fd6eebecac7baf42150feb653f76e74aa1b638a6eec74b991dac77a2a237217",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "t02",
+      "slug": "ez-bar-skullcrusher",
+      "name_en": "EZ Bar Skullcrusher",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [],
+      "region": "upper",
+      "equipment": [
+        "ezBar",
+        "bench"
+      ],
+      "level": "intermediate",
+      "type": "isolation",
+      "cues_en": [
+        "Upper arms stay vertical",
+        "Lower the bar toward the forehead",
+        "Extend through the elbows only"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/ez-bar-skullcrusher.mp4",
+        "path": "media/video/ez-bar-skullcrusher.mp4",
+        "bytes": 580309,
+        "sha256": "b921addf1f8e8417f7b62b4c8c47ca45b13edaaa34269429a7407902bb888ad1",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 7
+      }
+    },
+    {
+      "source_id": "t03",
+      "slug": "weighted-tricep-dips",
+      "name_en": "Weighted Tricep Dip",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest"
+      ],
+      "region": "upper",
+      "equipment": [
+        "dipBars"
+      ],
+      "level": "advanced",
+      "type": "compound",
+      "cues_en": [
+        "Keep the torso upright",
+        "Lower to a 90-degree elbow angle",
+        "Press up and lock out the triceps"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/weighted-tricep-dips.mp4",
+        "path": "media/video/weighted-tricep-dips.mp4",
+        "bytes": 349698,
+        "sha256": "3e25a2d9d5f7239b8aff969e3acebfcfd29e17192e7ef13ca1b50fbb4d8798ff",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 4.7
+      }
+    },
+    {
+      "source_id": "b01",
+      "slug": "standing-barbell-curl",
+      "name_en": "Standing Barbell Curl",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearm"
+      ],
+      "region": "upper",
+      "equipment": [
+        "barbell"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Elbows stay pinned to the sides",
+        "Curl without leaning back",
+        "Lower all the way to full extension"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/standing-barbell-curl.mp4",
+        "path": "media/video/standing-barbell-curl.mp4",
+        "bytes": 410834,
+        "sha256": "f4b18a0452de7b5fc10fe7fc8dd73ccda67204bd0bab788aef3bfcafe5f2b182",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "b02",
+      "slug": "incline-dumbbell-curl",
+      "name_en": "Incline Dumbbell Curl",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [],
+      "region": "upper",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "level": "intermediate",
+      "type": "isolation",
+      "cues_en": [
+        "Let the arms hang straight down behind the torso",
+        "Curl while keeping elbows still",
+        "Squeeze at the top, lower slowly"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/incline-dumbbell-curl.mp4",
+        "path": "media/video/incline-dumbbell-curl.mp4",
+        "bytes": 568802,
+        "sha256": "515edca026978f7305e566403a578d19a203712fe2ac4e6c8fde4a9b8ef07e22",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "b03",
+      "slug": "dumbbell-hammer-preacher-curl",
+      "name_en": "Hammer Preacher Curl",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearm"
+      ],
+      "region": "upper",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "level": "intermediate",
+      "type": "isolation",
+      "cues_en": [
+        "Neutral grip, thumb on top",
+        "Armpit snug against the pad",
+        "Stop just short of vertical at the top"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/dumbbell-hammer-preacher-curl.mp4",
+        "path": "media/video/dumbbell-hammer-preacher-curl.mp4",
+        "bytes": 685184,
+        "sha256": "8312c3981a89228e6d3632be292dde90e8c53be68249c6dce313a05a5f37754d",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 7.7
+      }
+    },
+    {
+      "source_id": "f01",
+      "slug": "seated-barbell-wrist-curl",
+      "name_en": "Seated Wrist Curl",
+      "primary_muscle": "forearm",
+      "secondary_muscles": [],
+      "region": "upper",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Forearms rest on the thighs, palms up",
+        "Let the bar roll to the fingertips",
+        "Curl the wrists up and squeeze"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/seated-barbell-wrist-curl.mp4",
+        "path": "media/video/seated-barbell-wrist-curl.mp4",
+        "bytes": 495081,
+        "sha256": "023ac9098f1ba04b0266954904ff5311bfa121a0530973e87d956856703c719b",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "f02",
+      "slug": "reverse-grip-barbell-curl",
+      "name_en": "Reverse-Grip EZ Curl",
+      "primary_muscle": "forearm",
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "region": "upper",
+      "equipment": [
+        "ezBar"
+      ],
+      "level": "intermediate",
+      "type": "isolation",
+      "cues_en": [
+        "Overhand grip on the angled part of the bar",
+        "Keep wrists neutral as you curl",
+        "Lower under control"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/reverse-grip-barbell-curl.mp4",
+        "path": "media/video/reverse-grip-barbell-curl.mp4",
+        "bytes": 370334,
+        "sha256": "e3b63ede814c7ca0ff6fd2d298741321212b222c9fac2021d1abcd5b74609ad8",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "f03",
+      "slug": "plate-pinch-carry",
+      "name_en": "Plate Pinch Carry",
+      "primary_muscle": "forearm",
+      "secondary_muscles": [
+        "traps"
+      ],
+      "region": "upper",
+      "equipment": [
+        "plate"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Pinch two plates smooth side out",
+        "Walk tall with short steps",
+        "Set down before the grip fails"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/plate-pinch-carry.mp4",
+        "path": "media/video/plate-pinch-carry.mp4",
+        "bytes": 847319,
+        "sha256": "75f5420784ee68271090d8b997dc821515f0cd9bbdd8af9396114c5e82f30270",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "r01",
+      "slug": "barbell-shrug",
+      "name_en": "Barbell Shrug",
+      "primary_muscle": "traps",
+      "secondary_muscles": [],
+      "region": "upper",
+      "equipment": [
+        "barbell"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Stand tall, arms straight",
+        "Lift shoulders toward the ears",
+        "Hold one second, no rolling"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell-shrug.mp4",
+        "path": "media/video/barbell-shrug.mp4",
+        "bytes": 361259,
+        "sha256": "af3f75530fcbc75d97529a03b2bfeff3729abfb9046752f1a712d848997e046f",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 6.3
+      }
+    },
+    {
+      "source_id": "r02",
+      "slug": "dumbbell-shrug",
+      "name_en": "Dumbbell Shrug",
+      "primary_muscle": "traps",
+      "secondary_muscles": [],
+      "region": "upper",
+      "equipment": [
+        "dumbbell"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Dumbbells at the sides, neutral grip",
+        "Shrug straight up",
+        "Lower to a full stretch"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/dumbbell-shrug.mp4",
+        "path": "media/video/dumbbell-shrug.mp4",
+        "bytes": 395334,
+        "sha256": "10a75b59e6f8a6fabe17a3d6541da6e252c22edfe266ccaf6765f5e40215d8fb",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "r03",
+      "slug": "barbell-upright-row",
+      "name_en": "Barbell Upright Row",
+      "primary_muscle": "traps",
+      "secondary_muscles": [
+        "shoulders"
+      ],
+      "region": "upper",
+      "equipment": [
+        "barbell"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Grip just outside shoulder-width",
+        "Pull the bar up leading with the elbows",
+        "Stop at lower-chest height"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell-upright-row.mp4",
+        "path": "media/video/barbell-upright-row.mp4",
+        "bytes": 303755,
+        "sha256": "1517a93fbd1233cbe3391f12d341728a364ad90985231e5ad3c49e69209ce51b",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 4.3
+      }
+    },
+    {
+      "source_id": "u01",
+      "slug": "seated-cable-row",
+      "name_en": "Seated Cable Row",
+      "primary_muscle": "upperBack",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "region": "upper",
+      "equipment": [
+        "cable"
+      ],
+      "level": "beginner",
+      "type": "compound",
+      "cues_en": [
+        "Sit tall with a slight knee bend",
+        "Pull the handle to the lower ribs",
+        "Let the shoulder blades reach forward on the return"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/seated-cable-row.mp4",
+        "path": "media/video/seated-cable-row.mp4",
+        "bytes": 432526,
+        "sha256": "855c11d0f0d9ed68ee342208832d94c93e40f9ed9f799fcc86812cef38ad28ef",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 7.3
+      }
+    },
+    {
+      "source_id": "u02",
+      "slug": "machine-t-bar-row",
+      "name_en": "Chest-Supported T-Bar Row",
+      "primary_muscle": "upperBack",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "region": "upper",
+      "equipment": [
+        "machine"
+      ],
+      "level": "beginner",
+      "type": "compound",
+      "cues_en": [
+        "Chest stays on the pad",
+        "Drive elbows back past the torso",
+        "Pause and squeeze the shoulder blades"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/machine-t-bar-row.mp4",
+        "path": "media/video/machine-t-bar-row.mp4",
+        "bytes": 529219,
+        "sha256": "f9d7e7011fc842dd6cdf97cbb96764370a2545ed170fdf83d631fb8c0b5c61cf",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 7.2
+      }
+    },
+    {
+      "source_id": "u03",
+      "slug": "bent-over-row",
+      "name_en": "Barbell Bent-Over Row",
+      "primary_muscle": "upperBack",
+      "secondary_muscles": [
+        "lats",
+        "lowerBack"
+      ],
+      "region": "upper",
+      "equipment": [
+        "barbell"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Hinge to about 45 degrees, flat back",
+        "Row the bar to the belly button",
+        "Lower without losing the hinge"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/bent-over-row.mp4",
+        "path": "media/video/bent-over-row.mp4",
+        "bytes": 531910,
+        "sha256": "bc4a8c75c6a3896f7206dcc12b9c31059f3a5c697d135a6b917bdd78636a0157",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "l01",
+      "slug": "lat-pull-down",
+      "name_en": "Lat Pulldown",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upperBack"
+      ],
+      "region": "upper",
+      "equipment": [
+        "cable"
+      ],
+      "level": "beginner",
+      "type": "compound",
+      "cues_en": [
+        "Grip just outside the shoulders",
+        "Pull the bar to the upper chest",
+        "Control the bar all the way up"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/lat-pull-down.mp4",
+        "path": "media/video/lat-pull-down.mp4",
+        "bytes": 488608,
+        "sha256": "6e036970d11a21751ff82f0f510210aadd735fed2028dfd048d75ae19d35942f",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "l02",
+      "slug": "wide-grip-pull-up",
+      "name_en": "Wide-Grip Pull-Up",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upperBack"
+      ],
+      "region": "upper",
+      "equipment": [
+        "pullupBar"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Start from a dead hang",
+        "Pull the chest toward the bar",
+        "Lower all the way each rep"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/wide-grip-pull-up.mp4",
+        "path": "media/video/wide-grip-pull-up.mp4",
+        "bytes": 419675,
+        "sha256": "36cd4dd2c16527e1fc191e5f771a72dd28e4c4e66f8ad29b4af003c2f6ff4e93",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 5.8
+      }
+    },
+    {
+      "source_id": "l03",
+      "slug": "straight-arm-lat-pull-down",
+      "name_en": "Straight-Arm Pulldown",
+      "primary_muscle": "lats",
+      "secondary_muscles": [],
+      "region": "upper",
+      "equipment": [
+        "cable"
+      ],
+      "level": "intermediate",
+      "type": "isolation",
+      "cues_en": [
+        "Arms nearly straight, slight hinge",
+        "Sweep the bar down to the thighs",
+        "Feel the lats, not the triceps"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/straight-arm-lat-pull-down.mp4",
+        "path": "media/video/straight-arm-lat-pull-down.mp4",
+        "bytes": 641063,
+        "sha256": "fa032c542b06b7193fc0818077a4616f30ce8467c5aaef329535497407d9b966",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "k01",
+      "slug": "superman",
+      "name_en": "Superman",
+      "primary_muscle": "lowerBack",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "region": "core",
+      "equipment": [
+        "bodyweight"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Lie face down, arms extended",
+        "Lift arms and legs together",
+        "Hold two seconds at the top"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/superman.mp4",
+        "path": "media/video/superman.mp4",
+        "bytes": 507965,
+        "sha256": "3338ecce8e2991629c79fc7d4315dfd94c679ee18531614c8de716b7466f97bd",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "a01",
+      "slug": "sit-up",
+      "name_en": "Sit-Up",
+      "primary_muscle": "abs",
+      "secondary_muscles": [],
+      "region": "core",
+      "equipment": [
+        "bodyweight"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Feet anchored, knees bent",
+        "Curl up one vertebra at a time",
+        "Lower slowly to the floor"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/sit-up.mp4",
+        "path": "media/video/sit-up.mp4",
+        "bytes": 355090,
+        "sha256": "c627ecaf66037b3b7865dfa611c9d4f1db576758e625bb235bd537f5281bf314",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 5
+      }
+    },
+    {
+      "source_id": "a02",
+      "slug": "lying-floor-leg-raise",
+      "name_en": "Lying Leg Raise",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hipFlexors"
+      ],
+      "region": "core",
+      "equipment": [
+        "bodyweight"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Press the lower back into the floor",
+        "Raise straight legs to vertical",
+        "Lower until just above the floor"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/lying-floor-leg-raise.mp4",
+        "path": "media/video/lying-floor-leg-raise.mp4",
+        "bytes": 593734,
+        "sha256": "00d60f108cf9e28b55ca1871c777d78359f6bfb070ca604ee8074a2028f36716",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "a03",
+      "slug": "weighted-crunch",
+      "name_en": "Weighted Plate Crunch",
+      "primary_muscle": "abs",
+      "secondary_muscles": [],
+      "region": "core",
+      "equipment": [
+        "plate"
+      ],
+      "level": "intermediate",
+      "type": "isolation",
+      "cues_en": [
+        "Hold the plate over the chest",
+        "Crunch the ribs toward the hips",
+        "Exhale hard at the top"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/weighted-crunch.mp4",
+        "path": "media/video/weighted-crunch.mp4",
+        "bytes": 515602,
+        "sha256": "94ca8aa1346a66ec4477be3dd6f4d276b82fd6d27460029a36c36af0bc75eef5",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "o01",
+      "slug": "tall-kneeling-cable-lift",
+      "name_en": "Kneeling Cable Lift",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "region": "core",
+      "equipment": [
+        "cable"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Kneel tall, hips square",
+        "Lift the rope diagonally across the body",
+        "Resist rotation on the way back"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/tall-kneeling-cable-lift.mp4",
+        "path": "media/video/tall-kneeling-cable-lift.mp4",
+        "bytes": 557043,
+        "sha256": "8814320a8ae2ad1772aa008fae68d061af5969c796668fce32ee6a9cbc12df47",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "o02",
+      "slug": "tall-kneeling-cable-chop",
+      "name_en": "Kneeling Cable Chop",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "region": "core",
+      "equipment": [
+        "cable"
+      ],
+      "level": "intermediate",
+      "type": "isolation",
+      "cues_en": [
+        "Start high on one side",
+        "Chop down across the body",
+        "Keep the hips facing forward"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/tall-kneeling-cable-chop.mp4",
+        "path": "media/video/tall-kneeling-cable-chop.mp4",
+        "bytes": 536918,
+        "sha256": "f832c70f2dec70a83672e084b6871caafc8394fe7f6d61a86b0954c14dade629",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "o03",
+      "slug": "split-stance-cable-lift",
+      "name_en": "Split-Stance Cable Lift",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "region": "core",
+      "equipment": [
+        "cable"
+      ],
+      "level": "intermediate",
+      "type": "isolation",
+      "cues_en": [
+        "Narrow split stance",
+        "Lift from low to high across the body",
+        "Stay balanced through the front foot"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/split-stance-cable-lift.mp4",
+        "path": "media/video/split-stance-cable-lift.mp4",
+        "bytes": 636756,
+        "sha256": "5de6e474047aa95988f550332a0be3e33cee094d37d9022657dbd3c70420127c",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "g01",
+      "slug": "barbell-hip-thrust",
+      "name_en": "Barbell Hip Thrust",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "region": "lower",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Upper back on the bench edge, bar over the hips",
+        "Drive through the heels to full hip extension",
+        "Chin tucked, ribs down at the top"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell-hip-thrust.mp4",
+        "path": "media/video/barbell-hip-thrust.mp4",
+        "bytes": 479580,
+        "sha256": "5a398e255028ed9b9344872d33cc23b0df577665b03ae6590c808cc7f8510e44",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 7
+      }
+    },
+    {
+      "source_id": "g02",
+      "slug": "hyperextension",
+      "name_en": "Back Extension",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings",
+        "lowerBack"
+      ],
+      "region": "lower",
+      "equipment": [
+        "machine"
+      ],
+      "level": "beginner",
+      "type": "compound",
+      "cues_en": [
+        "Pad just below the hip crease",
+        "Hinge down with a flat back",
+        "Rise until the body forms a line"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/hyperextension.mp4",
+        "path": "media/video/hyperextension.mp4",
+        "bytes": 446825,
+        "sha256": "d42636a992b73dab6b2ffbf26abbd786c2922aa3039c619c555b908fea16347f",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "g03",
+      "slug": "good-mornings",
+      "name_en": "Good Morning",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings",
+        "lowerBack"
+      ],
+      "region": "lower",
+      "equipment": [
+        "barbell"
+      ],
+      "level": "advanced",
+      "type": "compound",
+      "cues_en": [
+        "Bar on the upper back, soft knees",
+        "Push the hips back until the torso nears parallel",
+        "Stand up by squeezing the glutes"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/good-mornings.mp4",
+        "path": "media/video/good-mornings.mp4",
+        "bytes": 441917,
+        "sha256": "bf14b80adcbdba7951b9260e0ce4851d5879f5008421a7cbd02115b34724d38b",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "q01",
+      "slug": "barbell-back-squat",
+      "name_en": "Barbell Back Squat",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "adductors"
+      ],
+      "region": "lower",
+      "equipment": [
+        "barbell"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Brace before you descend",
+        "Knees track over the toes",
+        "Drive up through the whole foot"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell-back-squat.mp4",
+        "path": "media/video/barbell-back-squat.mp4",
+        "bytes": 589793,
+        "sha256": "efeb07ad150adda0c4fb9c54ef8935d6ba72b20cbb9eb44fe83048b0725163f6",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "q02",
+      "slug": "leg-press",
+      "name_en": "Leg Press",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "region": "lower",
+      "equipment": [
+        "machine"
+      ],
+      "level": "beginner",
+      "type": "compound",
+      "cues_en": [
+        "Feet shoulder-width, mid platform",
+        "Lower until knees reach about 90 degrees",
+        "Do not lock the knees at the top"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/leg-press.mp4",
+        "path": "media/video/leg-press.mp4",
+        "bytes": 667366,
+        "sha256": "8c176158b027eef44a33513b04cf83559605ce1b5237b48eeaf1fb9d03fcca76",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "q03",
+      "slug": "machine-hack-squat",
+      "name_en": "Hack Squat",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "region": "lower",
+      "equipment": [
+        "machine"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Back flat against the pad",
+        "Sink deep with control",
+        "Push through the mid-foot"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/machine-hack-squat.mp4",
+        "path": "media/video/machine-hack-squat.mp4",
+        "bytes": 750603,
+        "sha256": "2ffcdc5d4cbf60039907ac528d9d1c20dc10c0752febaadb76fd7a72cc87b984",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "q04",
+      "slug": "exercise-ball-wall-squat",
+      "name_en": "Stability Ball Wall Squat",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "region": "lower",
+      "equipment": [
+        "ball"
+      ],
+      "level": "beginner",
+      "type": "compound",
+      "cues_en": [
+        "Ball between the lower back and the wall",
+        "Squat down with the ball rolling with you",
+        "Stand tall and squeeze the glutes"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/exercise-ball-wall-squat.mp4",
+        "path": "media/video/exercise-ball-wall-squat.mp4",
+        "bytes": 340239,
+        "sha256": "f021447ebe74898d886b9ba23ffc11ea663e416231ec01f40bdc1da8f52d2244",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "h01",
+      "slug": "stiff-leg-deadlift",
+      "name_en": "Stiff-Leg Deadlift",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lowerBack"
+      ],
+      "region": "lower",
+      "equipment": [
+        "barbell"
+      ],
+      "level": "intermediate",
+      "type": "compound",
+      "cues_en": [
+        "Soft knees, bar close to the legs",
+        "Hinge until you feel a strong hamstring stretch",
+        "Return by driving the hips forward"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/stiff-leg-deadlift.mp4",
+        "path": "media/video/stiff-leg-deadlift.mp4",
+        "bytes": 421810,
+        "sha256": "0eb070d20b01b5c6c53744ae0934c7d2f69f2fbc6303cf7a8b7d42fa05cfcc03",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "h02",
+      "slug": "seated-leg-curl",
+      "name_en": "Seated Leg Curl",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [],
+      "region": "lower",
+      "equipment": [
+        "machine"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Line the knee up with the machine pivot",
+        "Curl the pad under the seat",
+        "Return slowly, keep tension"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/seated-leg-curl.mp4",
+        "path": "media/video/seated-leg-curl.mp4",
+        "bytes": 530075,
+        "sha256": "f88603a2d40de9d742dccdccd88e44a7abb7d2504aa6dabb8b0c4098b829f2b0",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 6.8
+      }
+    },
+    {
+      "source_id": "h03",
+      "slug": "exercise-ball-leg-curl",
+      "name_en": "Stability Ball Leg Curl",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "region": "lower",
+      "equipment": [
+        "ball"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Heels on the ball, hips lifted",
+        "Curl the ball toward the glutes",
+        "Keep the hips up throughout"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/exercise-ball-leg-curl.mp4",
+        "path": "media/video/exercise-ball-leg-curl.mp4",
+        "bytes": 443191,
+        "sha256": "ccf47a6bea898e544448fb28eba61a352213ab79f805c4f602610951acacc8cc",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "h04",
+      "slug": "nordic-hamstring-curl",
+      "name_en": "Nordic Hamstring Curl",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [],
+      "region": "lower",
+      "equipment": [
+        "bodyweight"
+      ],
+      "level": "advanced",
+      "type": "isolation",
+      "cues_en": [
+        "Kneel with ankles anchored",
+        "Lower the body forward as slowly as possible",
+        "Catch with the hands, push back up"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/nordic-hamstring-curl.mp4",
+        "path": "media/video/nordic-hamstring-curl.mp4",
+        "bytes": 625988,
+        "sha256": "ebe48b779a3e0d6d05ae6da4c0e169141ad6ac0d8f79b07378d9165082df044a",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "v01",
+      "slug": "standing-machine-calf-raise",
+      "name_en": "Standing Calf Raise",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "region": "lower",
+      "equipment": [
+        "machine"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Balls of the feet on the edge",
+        "Rise as high as possible",
+        "Lower into a full stretch"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/standing-machine-calf-raise.mp4",
+        "path": "media/video/standing-machine-calf-raise.mp4",
+        "bytes": 457605,
+        "sha256": "722bcb2ff5d63b6a295d950bdd8b9013d961c289611946f1c207106deefc9844",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "v02",
+      "slug": "seated-calf-raise",
+      "name_en": "Seated Calf Raise",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "region": "lower",
+      "equipment": [
+        "machine"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Pad snug above the knees",
+        "Press up through the big toe",
+        "Pause in the stretch"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/seated-calf-raise.mp4",
+        "path": "media/video/seated-calf-raise.mp4",
+        "bytes": 557530,
+        "sha256": "85c92922dd116ca5011688c9862b4bedad61095535dec1dd22dcd262a17682cd",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 5.5
+      }
+    },
+    {
+      "source_id": "v03",
+      "slug": "45-degree-leg-press-calf-raise",
+      "name_en": "Leg Press Calf Raise",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "region": "lower",
+      "equipment": [
+        "machine"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Only the balls of the feet on the platform",
+        "Knees straight but not locked",
+        "Full range, slow tempo"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/45-degree-leg-press-calf-raise.mp4",
+        "path": "media/video/45-degree-leg-press-calf-raise.mp4",
+        "bytes": 757410,
+        "sha256": "4b986a6c86916f7044c3381e2577024524eb2b305994a466606b2cce1b76f38d",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "d01",
+      "slug": "hip-adduction-machine",
+      "name_en": "Hip Adduction Machine",
+      "primary_muscle": "adductors",
+      "secondary_muscles": [],
+      "region": "lower",
+      "equipment": [
+        "machine"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Sit upright against the pad",
+        "Squeeze the legs together",
+        "Open slowly to a comfortable stretch"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/hip-adduction-machine.mp4",
+        "path": "media/video/hip-adduction-machine.mp4",
+        "bytes": 351994,
+        "sha256": "81e64b8fe0dd420ab8b6f4fd7c0c5131fac4e7358a90813006358f417e7a7183",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "d02",
+      "slug": "alternating-lateral-lunge-with-overhead-reach",
+      "name_en": "Lateral Lunge with Reach",
+      "primary_muscle": "adductors",
+      "secondary_muscles": [
+        "glutes",
+        "quads"
+      ],
+      "region": "lower",
+      "equipment": [
+        "bodyweight"
+      ],
+      "level": "beginner",
+      "type": "mobility",
+      "cues_en": [
+        "Step wide and sit into one hip",
+        "Reach both arms overhead",
+        "Alternate sides with control"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/alternating-lateral-lunge-with-overhead-reach.mp4",
+        "path": "media/video/alternating-lateral-lunge-with-overhead-reach.mp4",
+        "bytes": 756229,
+        "sha256": "d84a87b56c24cc22321ed6984e7966aa89c84583d262fadbb2aa2b94678df06e",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "d03",
+      "slug": "deep-squat-prying",
+      "name_en": "Deep Squat Pry",
+      "primary_muscle": "adductors",
+      "secondary_muscles": [
+        "hipFlexors"
+      ],
+      "region": "lower",
+      "equipment": [
+        "bodyweight"
+      ],
+      "level": "beginner",
+      "type": "mobility",
+      "cues_en": [
+        "Sink into a deep squat, heels down",
+        "Use the elbows to press the knees out",
+        "Shift side to side slowly"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/deep-squat-prying.mp4",
+        "path": "media/video/deep-squat-prying.mp4",
+        "bytes": 501514,
+        "sha256": "0fab2ae96ce1b097d64afc1533ffb62c5dbb0eaa9b1e5f0010d92c0ddbe59bf5",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "e02",
+      "slug": "cable-hip-abduction",
+      "name_en": "Cable Hip Abduction",
+      "primary_muscle": "abductors",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "region": "lower",
+      "equipment": [
+        "cable"
+      ],
+      "level": "beginner",
+      "type": "isolation",
+      "cues_en": [
+        "Cuff on the outside ankle",
+        "Sweep the leg out without leaning",
+        "Return over two seconds"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/cable-hip-abduction.mp4",
+        "path": "media/video/cable-hip-abduction.mp4",
+        "bytes": 350458,
+        "sha256": "de7685b61d4b5fead2a0b1e291621d90c8416a299b9bbe5a461ed152ccbd8050",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "m01",
+      "slug": "cradle-walk",
+      "name_en": "Cradle Walk",
+      "primary_muscle": "hipFlexors",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "region": "mobility",
+      "equipment": [
+        "bodyweight"
+      ],
+      "level": "beginner",
+      "type": "mobility",
+      "cues_en": [
+        "Lift one shin and hug it toward the chest",
+        "Rise onto the standing toes",
+        "Step forward and switch sides"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/cradle-walk.mp4",
+        "path": "media/video/cradle-walk.mp4",
+        "bytes": 569861,
+        "sha256": "c56eff174eaa9f00bf467203bfb572f1aa4d24fabb51009711d617106b55ed10",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "m02",
+      "slug": "fire-hydrant-circles",
+      "name_en": "Fire Hydrant Circles",
+      "primary_muscle": "hipFlexors",
+      "secondary_muscles": [
+        "abductors"
+      ],
+      "region": "mobility",
+      "equipment": [
+        "bodyweight"
+      ],
+      "level": "beginner",
+      "type": "mobility",
+      "cues_en": [
+        "Hands under shoulders, knees under hips",
+        "Draw big circles with one knee",
+        "Keep the torso still"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/fire-hydrant-circles.mp4",
+        "path": "media/video/fire-hydrant-circles.mp4",
+        "bytes": 432945,
+        "sha256": "a0365104831fb9499a64f3d94aa5d92f768548faf63416f78f8566ab9e8153ec",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 6.8
+      }
+    },
+    {
+      "source_id": "m03",
+      "slug": "kneeling-posterior-hip-capsule-mobilization",
+      "name_en": "Kneeling Hip Capsule Mobilization",
+      "primary_muscle": "hipFlexors",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "region": "mobility",
+      "equipment": [
+        "bodyweight"
+      ],
+      "level": "beginner",
+      "type": "mobility",
+      "cues_en": [
+        "Kneel with one leg crossed behind",
+        "Shift the hips back and to the side",
+        "Breathe into the stretch"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/kneeling-posterior-hip-capsule-mobilization.mp4",
+        "path": "media/video/kneeling-posterior-hip-capsule-mobilization.mp4",
+        "bytes": 449470,
+        "sha256": "86ac4397eeaf99dd4e1ae73c45d458117a9348679d5f1b024395517ec191f468",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 6.5
+      }
+    },
+    {
+      "source_id": "z01",
+      "slug": "it-band-foam-rolling",
+      "name_en": "IT Band Foam Rolling",
+      "primary_muscle": "itBand",
+      "secondary_muscles": [
+        "quads"
+      ],
+      "region": "mobility",
+      "equipment": [
+        "roller"
+      ],
+      "level": "beginner",
+      "type": "recovery",
+      "cues_en": [
+        "Lie on your side over the roller",
+        "Roll from hip to just above the knee",
+        "Pause on tight spots for a breath"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/it-band-foam-rolling.mp4",
+        "path": "media/video/it-band-foam-rolling.mp4",
+        "bytes": 547525,
+        "sha256": "232f2ee8fe2032a1ed025396dadeefc7c4e38da3a13788c535b7a875f78fb991",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "z02",
+      "slug": "plantar-fascia-lacrosse-ball",
+      "name_en": "Plantar Fascia Release",
+      "primary_muscle": "plantar",
+      "secondary_muscles": [],
+      "region": "mobility",
+      "equipment": [
+        "lacrosse"
+      ],
+      "level": "beginner",
+      "type": "recovery",
+      "cues_en": [
+        "Stand and place the ball under the arch",
+        "Roll heel to toe with light pressure",
+        "Spend extra time on tender spots"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/plantar-fascia-lacrosse-ball.mp4",
+        "path": "media/video/plantar-fascia-lacrosse-ball.mp4",
+        "bytes": 472690,
+        "sha256": "d46872c8cc73c90787012fabaea369d317a0a54999fe59cafa74c9ce895a1a6a",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "z03",
+      "slug": "palmar-fascia-lacrosse-ball",
+      "name_en": "Palm Release",
+      "primary_muscle": "palmar",
+      "secondary_muscles": [
+        "forearm"
+      ],
+      "region": "mobility",
+      "equipment": [
+        "lacrosse"
+      ],
+      "level": "beginner",
+      "type": "recovery",
+      "cues_en": [
+        "Pin the ball under the palm on a table",
+        "Roll in small circles",
+        "Open and close the fingers as you roll"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/palmar-fascia-lacrosse-ball.mp4",
+        "path": "media/video/palmar-fascia-lacrosse-ball.mp4",
+        "bytes": 438529,
+        "sha256": "59c5ad5015abfda4df6a4bfd23c790a2421440f4c916f98c1d9031223e74dbc3",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    },
+    {
+      "source_id": "z04",
+      "slug": "neck-tiger-tail",
+      "name_en": "Neck Release",
+      "primary_muscle": "neck",
+      "secondary_muscles": [
+        "traps"
+      ],
+      "region": "mobility",
+      "equipment": [
+        "roller"
+      ],
+      "level": "beginner",
+      "type": "recovery",
+      "cues_en": [
+        "Roll the stick along the side of the neck",
+        "Use gentle pressure only",
+        "Turn the head slowly while rolling"
+      ],
+      "video": {
+        "url": "https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/neck-tiger-tail.mp4",
+        "path": "media/video/neck-tiger-tail.mp4",
+        "bytes": 470511,
+        "sha256": "011e4718aa259242667d1a6b6edaa28e16ce8858960de932dbec150ece25d0c6",
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 8
+      }
+    }
+  ]
+}
