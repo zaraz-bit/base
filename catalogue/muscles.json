@@ -1,1 +1,53 @@
 
+{
+  "version": 1,
+  "groups": [
+    {"id": "back", "name_en": "Back", "name_fa": "عضلات پشت"},
+    {"id": "lower_back", "name_en": "Lower Back", "name_fa": "پایین کمر"},
+    {"id": "chest", "name_en": "Chest", "name_fa": "سینه"},
+    {"id": "shoulders", "name_en": "Shoulders", "name_fa": "سرشانه"},
+    {"id": "arms", "name_en": "Arms", "name_fa": "بازو"},
+    {"id": "forearms", "name_en": "Forearms", "name_fa": "ساعد"},
+    {"id": "core", "name_en": "Core", "name_fa": "شکم و میان‌تنه"},
+    {"id": "upper_legs", "name_en": "Upper Legs", "name_fa": "ران"},
+    {"id": "lower_legs", "name_en": "Lower Legs", "name_fa": "ساق پا"},
+    {"id": "neck", "name_en": "Neck", "name_fa": "گردن"}
+  ],
+  "muscles": [
+    {"id": "latissimus_dorsi", "name_en": "Latissimus Dorsi", "name_fa": "زیر بغل"},
+    {"id": "trapezius_upper", "name_en": "Upper Trapezius", "name_fa": "کول بالایی"},
+    {"id": "trapezius_middle", "name_en": "Middle Trapezius", "name_fa": "کول میانی"},
+    {"id": "trapezius_lower", "name_en": "Lower Trapezius", "name_fa": "کول پایینی"},
+    {"id": "rhomboids", "name_en": "Rhomboids", "name_fa": "رومبوئیدها"},
+    {"id": "teres_major", "name_en": "Teres Major", "name_fa": "گرد بزرگ"},
+    {"id": "teres_minor", "name_en": "Teres Minor", "name_fa": "گرد کوچک"},
+    {"id": "infraspinatus", "name_en": "Infraspinatus", "name_fa": "تحت خاری"},
+    {"id": "erector_spinae", "name_en": "Erector Spinae", "name_fa": "راست‌کننده ستون فقرات"},
+    {"id": "multifidus", "name_en": "Multifidus", "name_fa": "مولتیفیدوس"},
+    {"id": "pectoralis_major", "name_en": "Pectoralis Major", "name_fa": "سینه‌ای بزرگ"},
+    {"id": "pectoralis_minor", "name_en": "Pectoralis Minor", "name_fa": "سینه‌ای کوچک"},
+    {"id": "deltoid_anterior", "name_en": "Anterior Deltoid", "name_fa": "دلتوئید قدامی"},
+    {"id": "deltoid_lateral", "name_en": "Lateral Deltoid", "name_fa": "دلتوئید جانبی"},
+    {"id": "deltoid_posterior", "name_en": "Posterior Deltoid", "name_fa": "دلتوئید خلفی"},
+    {"id": "biceps_brachii", "name_en": "Biceps Brachii", "name_fa": "دوسر بازویی"},
+    {"id": "brachialis", "name_en": "Brachialis", "name_fa": "براکیالیس"},
+    {"id": "triceps_brachii", "name_en": "Triceps Brachii", "name_fa": "سه‌سر بازویی"},
+    {"id": "brachioradialis", "name_en": "Brachioradialis", "name_fa": "براکیورادیالیس"},
+    {"id": "rectus_abdominis", "name_en": "Rectus Abdominis", "name_fa": "راست شکمی"},
+    {"id": "external_oblique", "name_en": "External Oblique", "name_fa": "مورب خارجی شکم"},
+    {"id": "internal_oblique", "name_en": "Internal Oblique", "name_fa": "مورب داخلی شکم"},
+    {"id": "transverse_abdominis", "name_en": "Transverse Abdominis", "name_fa": "عرضی شکم"},
+    {"id": "gluteus_maximus", "name_en": "Gluteus Maximus", "name_fa": "سرینی بزرگ"},
+    {"id": "gluteus_medius", "name_en": "Gluteus Medius", "name_fa": "سرینی میانی"},
+    {"id": "gluteus_minimus", "name_en": "Gluteus Minimus", "name_fa": "سرینی کوچک"},
+    {"id": "quadriceps", "name_en": "Quadriceps", "name_fa": "چهارسر ران"},
+    {"id": "hamstrings", "name_en": "Hamstrings", "name_fa": "همسترینگ"},
+    {"id": "adductors", "name_en": "Hip Adductors", "name_fa": "نزدیک‌کننده‌های ران"},
+    {"id": "abductors", "name_en": "Hip Abductors", "name_fa": "دورکننده‌های ران"},
+    {"id": "gastrocnemius", "name_en": "Gastrocnemius", "name_fa": "دوقلوی ساق"},
+    {"id": "soleus", "name_en": "Soleus", "name_fa": "نعلی ساق"},
+    {"id": "tibialis_anterior", "name_en": "Tibialis Anterior", "name_fa": "درشت‌نی قدامی"},
+    {"id": "sternocleidomastoid", "name_en": "Sternocleidomastoid", "name_fa": "جناغی‌چنبری‌پستانی"}
+  ]
+}
+
