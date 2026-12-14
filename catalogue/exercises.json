@@ -1,1 +1,46 @@
 
+{
+  "schema_version": 1,
+  "exercises": [
+  ],
+  "field_definitions": {
+    "id": "Unique exercise identifier",
+    "name_en": "Exercise name in English",
+    "name_fa": "Exercise name in Persian",
+    "description_en": "Exercise description in English",
+    "description_fa": "Exercise description in Persian",
+    "primary_muscles": "Main muscles targeted",
+    "secondary_muscles": "Secondary muscles involved",
+    "equipment": "Required equipment",
+    "movement_pattern": "Movement category",
+    "exercise_type": "Exercise classification",
+    "difficulty": "Difficulty level",
+    "laterality": "Bilateral or unilateral",
+    "grip": "Grip type and orientation",
+    "execution": "Step-by-step instructions",
+    "common_mistakes": "Common execution mistakes",
+    "media": "Images and videos",
+    "source": "Original exercise data source"
+  },
+  "allowed_values": {
+    "exercise_type": [
+      "strength",
+      "cardio",
+      "mobility",
+      "stretching",
+      "rehabilitation",
+      "plyometric"
+    ],
+    "difficulty": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "laterality": [
+      "bilateral",
+      "unilateral",
+      "alternating"
+    ]
+  }
+}
+
