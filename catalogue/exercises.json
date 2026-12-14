@@ -2,22 +2,80 @@
 {
   "schema_version": 1,
   "exercises": [
+    {
+      "id": "opengym_0001",
+      "source_id": "0001",
+      "name_en": "3/4 Sit-up",
+      "name_fa": "درازونشست سه‌چهارم",
+      "description_en": "A shortened sit-up that stops at about 45 degrees, keeping tension on the abs.",
+      "description_fa": "نوعی درازونشست کوتاه‌شده که در زاویه حدود ۴۵ درجه متوقف می‌شود و تنش را روی عضلات شکم حفظ می‌کند.",
+      "primary_muscles": [
+        "rectus_abdominis"
+      ],
+      "secondary_muscles": [
+        "iliopsoas",
+        "erector_spinae"
+      ],
+      "source_muscle_labels": [
+        "abs",
+        "hip flexors",
+        "lower back"
+      ],
+      "equipment": [
+        "body weight"
+      ],
+      "movement_pattern": "trunk_flexion",
+      "exercise_type": "strength",
+      "difficulty": "beginner",
+      "laterality": "bilateral",
+      "grip": null,
+      "execution": [
+        {
+          "en": "Lie flat on your back with your knees bent and feet flat on the ground.",
+          "fa": "به پشت دراز بکشید، زانوها را خم کنید و کف پاها را روی زمین قرار دهید."
+        },
+        {
+          "en": "Place your hands behind your head with your elbows pointing outward.",
+          "fa": "دست‌ها را پشت سر قرار دهید و آرنج‌ها را به طرفین باز کنید."
+        },
+        {
+          "en": "Engage your abs and slowly lift your upper body until your torso reaches about a 45-degree angle.",
+          "fa": "عضلات شکم را منقبض کنید و بالاتنه را به‌آرامی تا زاویه حدود ۴۵ درجه بالا بیاورید."
+        },
+        {
+          "en": "Pause briefly, then slowly lower your upper body to the starting position.",
+          "fa": "کمی مکث کنید و سپس بالاتنه را به‌آرامی به نقطه شروع برگردانید."
+        }
+      ],
+      "common_mistakes": [],
+      "media": {
+        "images": [],
+        "videos": []
+      },
+      "source": {
+        "repository": "DuarteSantos8/openGym",
+        "file": "catalogue/exercises/0001.json",
+        "source_id": "0001"
+      }
+    }
   ],
   "field_definitions": {
     "id": "Unique exercise identifier",
+    "source_id": "Original exercise ID",
     "name_en": "Exercise name in English",
     "name_fa": "Exercise name in Persian",
     "description_en": "Exercise description in English",
     "description_fa": "Exercise description in Persian",
     "primary_muscles": "Main muscles targeted",
     "secondary_muscles": "Secondary muscles involved",
+    "source_muscle_labels": "Original muscle labels from the source",
     "equipment": "Required equipment",
     "movement_pattern": "Movement category",
     "exercise_type": "Exercise classification",
     "difficulty": "Difficulty level",
     "laterality": "Bilateral or unilateral",
     "grip": "Grip type and orientation",
-    "execution": "Step-by-step instructions",
+    "execution": "Step-by-step instructions in English and Persian",
     "common_mistakes": "Common execution mistakes",
     "media": "Images and videos",
     "source": "Original exercise data source"
@@ -43,4 +101,3 @@
     ]
   }
 }
-
