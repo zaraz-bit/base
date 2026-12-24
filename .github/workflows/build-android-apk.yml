@@ -168,7 +168,10 @@ jobs:
                   final data = snapshot.data!;
                   final filtered = data.exercises.where((e) {
                     final name = (e['name_en'] ?? '').toString().toLowerCase();
-                    final equipment = (e['equipment'] as List? ?? []).join(' ').toLowerCase();
+                    final rawEquipment = e['equipment'];
+                    final equipment = rawEquipment is List
+                        ? rawEquipment.join(' ').toLowerCase()
+                        : (rawEquipment ?? '').toString().toLowerCase();
                     final q = query.trim().toLowerCase();
                     return q.isEmpty || name.contains(q) || equipment.contains(q);
                   }).toList()
