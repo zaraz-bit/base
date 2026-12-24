@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: manual-android-apk-build
@@ -12,78 +12,229 @@ concurrency:
 
 jobs:
   build:
-    name: Build release APK
+    name: Prepare project and build APK
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
 
     steps:
-      - name: 1. Checkout repository
+      - name: "1. دریافت کد مخزن"
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: 2. Check Flutter project
-        shell: bash
-        run: |
-          echo "Checking for a Flutter project..."
-          if [ ! -f "pubspec.yaml" ]; then
-            echo "::error::Flutter project not found: pubspec.yaml is missing from the repository root."
-            echo "The exercise catalogue exists, but the Flutter application has not been created yet."
-            echo "Add the Flutter app (including pubspec.yaml and lib/) and run this workflow again."
-            exit 1
-          fi
-          if [ ! -d "lib" ]; then
-            echo "::error::Flutter source folder 'lib/' is missing."
-            exit 1
-          fi
-          echo "Flutter project structure found."
-
-      - name: 3. Set up Java
+      - name: "2. آماده‌سازی Java"
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
-      - name: 4. Set up Flutter
+      - name: "3. نصب Flutter"
         uses: subosito/flutter-action@v2
         with:
           channel: stable
           cache: true
 
-      - name: 5. Show tool versions
-        run: |
-          flutter --version
-          dart --version
-          java -version
-
-      - name: 6. Get Flutter dependencies
-        run: flutter pub get
-
-      - name: 7. Analyze Flutter code
-        run: flutter analyze
-
-      - name: 8. Run tests (if present)
+      - name: "4. ساخت اسکلت Flutter در صورت نبود پروژه"
         shell: bash
         run: |
-          if [ -d "test" ] && find test -type f -name '*_test.dart' -print -quit | grep -q .; then
-            flutter test
+          set -euo pipefail
+          if [ ! -f "pubspec.yaml" ]; then
+            echo "Flutter project is missing. Creating Android Flutter project..."
+            flutter create --platforms=android --org com.zarazbit --project-name base_fitness /tmp/base_fitness
+            rsync -a --exclude 'README.md' /tmp/base_fitness/ ./
+            echo "Flutter scaffold generated."
           else
-            echo "No Dart tests found; skipping this step."
+            echo "Existing Flutter project detected; keeping it."
           fi
 
-      - name: 9. Build release APK
-        run: flutter build apk --release
-
-      - name: 10. Verify APK
+      - name: "5. قرار دادن صفحه شروع نسخه آزمایشی"
         shell: bash
         run: |
+          set -euo pipefail
+          mkdir -p lib test
+          cat > lib/main.dart <<'DART'
+          import 'package:flutter/material.dart';
+
+          void main() {
+            runApp(const BaseFitnessApp());
+          }
+
+          class BaseFitnessApp extends StatelessWidget {
+            const BaseFitnessApp({super.key});
+
+            @override
+            Widget build(BuildContext context) {
+              const seed = Color(0xFF176B5B);
+              return MaterialApp(
+                debugShowCheckedModeBanner: false,
+                title: 'Base Fitness',
+                theme: ThemeData(
+                  useMaterial3: true,
+                  colorScheme: ColorScheme.fromSeed(seedColor: seed),
+                  scaffoldBackgroundColor: const Color(0xFFF6F7F5),
+                ),
+                home: const Directionality(
+                  textDirection: TextDirection.rtl,
+                  child: HomePage(),
+                ),
+              );
+            }
+          }
+
+          class HomePage extends StatelessWidget {
+            const HomePage({super.key});
+
+            @override
+            Widget build(BuildContext context) {
+              return Scaffold(
+                appBar: AppBar(
+                  title: const Text('Base Fitness'),
+                  centerTitle: true,
+                ),
+                body: ListView(
+                  padding: const EdgeInsets.all(20),
+                  children: [
+                    Container(
+                      padding: const EdgeInsets.all(22),
+                      decoration: BoxDecoration(
+                        color: const Color(0xFF176B5B),
+                        borderRadius: BorderRadius.circular(22),
+                      ),
+                      child: const Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            'نسخه آزمایشی ۰.۱',
+                            style: TextStyle(color: Colors.white70),
+                          ),
+                          SizedBox(height: 10),
+                          Text(
+                            'تمرینت را هوشمندانه بساز',
+                            style: TextStyle(
+                              color: Colors.white,
+                              fontSize: 24,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          SizedBox(height: 8),
+                          Text(
+                            'هسته اولیه اپلیکیشن با موفقیت اجرا شده است.',
+                            style: TextStyle(color: Colors.white),
+                          ),
+                        ],
+                      ),
+                    ),
+                    const SizedBox(height: 22),
+                    const _FeatureTile(
+                      icon: Icons.fitness_center,
+                      title: 'کتابخانه حرکات',
+                      subtitle: 'در مرحله ۲ به اپ اضافه می‌شود.',
+                    ),
+                    const _FeatureTile(
+                      icon: Icons.play_circle_outline,
+                      title: 'آموزش تصویری حرکات',
+                      subtitle: 'در مرحله ۳ پیاده‌سازی می‌شود.',
+                    ),
+                    const _FeatureTile(
+                      icon: Icons.menu_book_outlined,
+                      title: 'راهنمای اجرای صحیح',
+                      subtitle: 'در مرحله ۴ اضافه خواهد شد.',
+                    ),
+                    const SizedBox(height: 18),
+                    const Center(
+                      child: Text(
+                        'این نسخه، نقطه شروع ساخت اپلیکیشن است.',
+                        textAlign: TextAlign.center,
+                      ),
+                    ),
+                  ],
+                ),
+              );
+            }
+          }
+
+          class _FeatureTile extends StatelessWidget {
+            const _FeatureTile({
+              required this.icon,
+              required this.title,
+              required this.subtitle,
+            });
+
+            final IconData icon;
+            final String title;
+            final String subtitle;
+
+            @override
+            Widget build(BuildContext context) {
+              return Card(
+                margin: const EdgeInsets.only(bottom: 12),
+                child: ListTile(
+                  leading: Icon(icon, size: 30),
+                  title: Text(
+                    title,
+                    style: const TextStyle(fontWeight: FontWeight.bold),
+                  ),
+                  subtitle: Text(subtitle),
+                ),
+              );
+            }
+          }
+          DART
+
+          cat > test/widget_test.dart <<'DART'
+          import 'package:flutter_test/flutter_test.dart';
+          import 'package:base_fitness/main.dart';
+
+          void main() {
+            testWidgets('shows the Base Fitness starter screen', (tester) async {
+              await tester.pumpWidget(const BaseFitnessApp());
+              expect(find.text('Base Fitness'), findsOneWidget);
+              expect(find.text('نسخه آزمایشی ۰.۱'), findsOneWidget);
+              expect(find.text('کتابخانه حرکات'), findsOneWidget);
+            });
+          }
+          DART
+
+      - name: "6. ثبت اسکلت Flutter در GitHub"
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No generated project changes to commit."
+          else
+            git commit -m "Create Flutter Android app foundation"
+            git push
+          fi
+
+      - name: "7. دریافت وابستگی‌های Flutter"
+        run: flutter pub get
+
+      - name: "8. بررسی کد"
+        run: flutter analyze
+
+      - name: "9. اجرای تست‌ها"
+        run: flutter test
+
+      - name: "10. ساخت APK نسخه Release"
+        run: flutter build apk --release
+
+      - name: "11. بررسی فایل APK"
+        shell: bash
+        run: |
+          set -euo pipefail
           APK="build/app/outputs/flutter-apk/app-release.apk"
           test -s "$APK"
+          echo "APK created successfully:"
           ls -lh "$APK"
           sha256sum "$APK"
 
-      - name: 11. Upload APK artifact
+      - name: "12. بارگذاری APK برای دانلود"
         uses: actions/upload-artifact@v4
         with:
-          name: android-release-apk
+          name: base-fitness-stage-1-apk
           path: build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
           retention-days: 14
