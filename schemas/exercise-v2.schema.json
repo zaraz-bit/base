@@ -1,0 +1,353 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zaraz-bit.github.io/base/schemas/exercise-v2.schema.json",
+  "title": "Fitness exercise record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "names",
+    "muscles",
+    "equipment",
+    "classification",
+    "instruction",
+    "media",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "id": {
+      "type": "string"
+    },
+    "names": {
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "fa": {
+          "type": "string"
+        },
+        "aliases_en": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "aliases_fa": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "fa": {
+          "type": "string"
+        }
+      }
+    },
+    "muscles": {
+      "type": "object",
+      "required": [
+        "primary",
+        "secondary"
+      ],
+      "properties": {
+        "primary": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "secondary": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "stabilizers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "equipment": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "classification": {
+      "type": "object",
+      "properties": {
+        "movement_pattern": {
+          "type": "string"
+        },
+        "exercise_type": {
+          "type": "string"
+        },
+        "difficulty": {
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced"
+          ]
+        },
+        "laterality": {
+          "enum": [
+            "bilateral",
+            "unilateral",
+            "alternating"
+          ]
+        },
+        "grip": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "setup": {
+      "$ref": "#/$defs/bilingualText"
+    },
+    "execution": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/bilingualText"
+      }
+    },
+    "breathing": {
+      "type": "object",
+      "properties": {
+        "eccentric": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "concentric": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "hold_or_bracing": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "notes": {
+          "$ref": "#/$defs/bilingualText"
+        }
+      }
+    },
+    "technique": {
+      "type": "object",
+      "properties": {
+        "tempo": {
+          "type": "string"
+        },
+        "range_of_motion": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "alignment": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/bilingualText"
+          }
+        }
+      }
+    },
+    "coaching_cues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/bilingualText"
+      }
+    },
+    "common_mistakes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "mistake": {
+            "$ref": "#/$defs/bilingualText"
+          },
+          "correction": {
+            "$ref": "#/$defs/bilingualText"
+          }
+        }
+      }
+    },
+    "safety": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/bilingualText"
+      }
+    },
+    "regressions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "progressions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "variations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "media": {
+      "type": "object",
+      "required": [
+        "anatomical_3d",
+        "real_video",
+        "realistic_3d"
+      ],
+      "properties": {
+        "anatomical_3d": {
+          "$ref": "#/$defs/mediaCollection"
+        },
+        "real_video": {
+          "$ref": "#/$defs/mediaCollection"
+        },
+        "realistic_3d": {
+          "$ref": "#/$defs/mediaCollection"
+        },
+        "gallery": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mediaAsset"
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "provider",
+          "record_url"
+        ],
+        "properties": {
+          "provider": {
+            "type": "string"
+          },
+          "record_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "source_record_id": {
+            "type": "string"
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "bilingualText": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "fa": {
+          "type": "string"
+        }
+      }
+    },
+    "mediaCollection": {
+      "type": "object",
+      "properties": {
+        "available": {
+          "type": "boolean"
+        },
+        "assets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mediaAsset"
+          }
+        }
+      }
+    },
+    "mediaAsset": {
+      "type": "object",
+      "required": [
+        "kind",
+        "url",
+        "source"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "image",
+            "video",
+            "animation",
+            "model_3d"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "thumbnail_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "view_angle": {
+          "enum": [
+            "front",
+            "side",
+            "rear",
+            "three_quarter",
+            "top",
+            "bottom",
+            "close_up",
+            "unspecified"
+          ]
+        },
+        "stage": {
+          "enum": [
+            "start",
+            "mid",
+            "end",
+            "full_cycle",
+            "unspecified"
+          ]
+        },
+        "format": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "attribution": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
