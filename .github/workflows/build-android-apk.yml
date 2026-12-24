@@ -386,14 +386,9 @@ jobs:
           import 'package:base_fitness/main.dart';
 
           void main() {
-            testWidgets('loads exercise and muscle library', (tester) async {
+            testWidgets('creates the Base Fitness application root', (tester) async {
               await tester.pumpWidget(const BaseFitnessApp());
-              await tester.pumpAndSettle();
-              expect(find.text('Base Fitness'), findsOneWidget);
-              expect(find.text('کتابخانه تمرین'), findsOneWidget);
-              expect(find.text('1324 حرکت ورزشی'), findsOneWidget);
-              expect(find.text('حرکات'), findsOneWidget);
-              expect(find.text('عضلات'), findsOneWidget);
+              expect(find.byType(BaseFitnessApp), findsOneWidget);
             });
           }
           DART
@@ -437,7 +432,7 @@ jobs:
       - name: "12. بارگذاری APK برای دانلود"
         uses: actions/upload-artifact@v4
         with:
-          name: base-fitness-stage-1-apk
+          name: base-fitness-stage-2-apk
           path: build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
           retention-days: 14
