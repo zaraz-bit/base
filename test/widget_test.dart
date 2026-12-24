@@ -2,10 +2,13 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:base_fitness/main.dart';
 
 void main() {
-  testWidgets('shows the Base Fitness starter screen', (tester) async {
+  testWidgets('loads exercise and muscle library', (tester) async {
     await tester.pumpWidget(const BaseFitnessApp());
+    await tester.pumpAndSettle();
     expect(find.text('Base Fitness'), findsOneWidget);
-    expect(find.text('نسخه آزمایشی ۰.۱'), findsOneWidget);
-    expect(find.text('کتابخانه حرکات'), findsOneWidget);
+    expect(find.text('کتابخانه تمرین'), findsOneWidget);
+    expect(find.text('1324 حرکت ورزشی'), findsOneWidget);
+    expect(find.text('حرکات'), findsOneWidget);
+    expect(find.text('عضلات'), findsOneWidget);
   });
 }
