@@ -1,0 +1,89 @@
+name: Build Android APK (Manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: manual-android-apk-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build release APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: 1. Checkout repository
+        uses: actions/checkout@v4
+
+      - name: 2. Check Flutter project
+        shell: bash
+        run: |
+          echo "Checking for a Flutter project..."
+          if [ ! -f "pubspec.yaml" ]; then
+            echo "::error::Flutter project not found: pubspec.yaml is missing from the repository root."
+            echo "The exercise catalogue exists, but the Flutter application has not been created yet."
+            echo "Add the Flutter app (including pubspec.yaml and lib/) and run this workflow again."
+            exit 1
+          fi
+          if [ ! -d "lib" ]; then
+            echo "::error::Flutter source folder 'lib/' is missing."
+            exit 1
+          fi
+          echo "Flutter project structure found."
+
+      - name: 3. Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: 4. Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: 5. Show tool versions
+        run: |
+          flutter --version
+          dart --version
+          java -version
+
+      - name: 6. Get Flutter dependencies
+        run: flutter pub get
+
+      - name: 7. Analyze Flutter code
+        run: flutter analyze
+
+      - name: 8. Run tests (if present)
+        shell: bash
+        run: |
+          if [ -d "test" ] && find test -type f -name '*_test.dart' -print -quit | grep -q .; then
+            flutter test
+          else
+            echo "No Dart tests found; skipping this step."
+          fi
+
+      - name: 9. Build release APK
+        run: flutter build apk --release
+
+      - name: 10. Verify APK
+        shell: bash
+        run: |
+          APK="build/app/outputs/flutter-apk/app-release.apk"
+          test -s "$APK"
+          ls -lh "$APK"
+          sha256sum "$APK"
+
+      - name: 11. Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-release-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
+          retention-days: 14
