@@ -327,7 +327,7 @@ class _LibraryHomePageState extends State<LibraryHomePage> {
             body: Center(
               child: Padding(
                 padding: const EdgeInsets.all(24),
-                child: Text('خطا در بارگذاری کتابخانه: \${snapshot.error}'),
+                child: Text('خطا در بارگذاری کتابخانه: ${snapshot.error}'),
               ),
             ),
           );
@@ -392,7 +392,7 @@ class _LibraryHomePageState extends State<LibraryHomePage> {
                   style: TextStyle(color: Colors.white70)),
               const SizedBox(height: 6),
               Text(
-                '\${data.exercises.length} حرکت ورزشی',
+                '${data.exercises.length} حرکت ورزشی',
                 style: const TextStyle(
                   color: Colors.white,
                   fontSize: 24,
@@ -423,7 +423,7 @@ class _LibraryHomePageState extends State<LibraryHomePage> {
                     (group['name_fa'] ?? '').toString(),
                     style: const TextStyle(fontWeight: FontWeight.bold),
                   ),
-                  subtitle: Text('\${options.length} بخش عضلانی دارای حرکت'),
+                  subtitle: Text('${options.length} بخش عضلانی دارای حرکت'),
                   trailing: const Icon(Icons.chevron_left),
                   onTap: () => Navigator.push(
                     context,
@@ -477,7 +477,7 @@ class _LibraryHomePageState extends State<LibraryHomePage> {
       padding: const EdgeInsets.all(16),
       children: [
         Text(
-          '\${selected.length} حرکت انتخاب‌شده',
+          '${selected.length} حرکت انتخاب‌شده',
           style: Theme.of(context).textTheme.titleMedium,
         ),
         const SizedBox(height: 8),
@@ -487,7 +487,7 @@ class _LibraryHomePageState extends State<LibraryHomePage> {
             child: ListTile(
               title: Text((exercise['name_en'] ?? '').toString()),
               subtitle: Text(
-                '\${exercise['primary_muscle_source_label'] ?? ''} • \${exercise['equipment'] ?? ''}',
+                '${exercise['primary_muscle_source_label'] ?? ''} • ${exercise['equipment'] ?? ''}',
               ),
               trailing: IconButton(
                 tooltip: 'حذف از فهرست تمرین',
@@ -546,7 +546,7 @@ class MuscleSelectionPage extends StatelessWidget {
               margin: const EdgeInsets.only(bottom: 10),
               child: ListTile(
                 title: Text(option.nameFa),
-                subtitle: Text('\${option.nameEn} • \${count} حرکت'),
+                subtitle: Text('${option.nameEn} • ${count} حرکت'),
                 trailing: const Icon(Icons.chevron_left),
                 onTap: () => Navigator.push(
                   context,
@@ -620,7 +620,7 @@ class _ExerciseSelectionPageState extends State<ExerciseSelectionPage> {
             child: Align(
               alignment: Alignment.centerRight,
               child: Text(
-                '\${items.length} حرکت مرتبط',
+                '${items.length} حرکت مرتبط',
                 style: Theme.of(context).textTheme.titleMedium,
               ),
             ),
@@ -650,7 +650,7 @@ class _ExerciseSelectionPageState extends State<ExerciseSelectionPage> {
                         child: ListTile(
                           title: Text((exercise['name_en'] ?? '').toString()),
                           subtitle: Text(
-                            '\${exercise['equipment'] ?? ''} • شناسه \${id}',
+                            '${exercise['equipment'] ?? ''} • شناسه ${id}',
                           ),
                           trailing: IconButton(
                             tooltip: added
@@ -704,7 +704,13 @@ class ExerciseDetailPage extends StatefulWidget {
 }
 
 class _ExerciseDetailPageState extends State<ExerciseDetailPage> {
-  late bool isSelected = widget.initiallySelected;
+  late bool isSelected;
+
+  @override
+  void initState() {
+    super.initState();
+    isSelected = widget.initiallySelected;
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -772,7 +778,7 @@ class _ExerciseDetailPageState extends State<ExerciseDetailPage> {
           ...steps.asMap().entries.map(
                 (entry) => Padding(
                   padding: const EdgeInsets.only(bottom: 10),
-                  child: Text('\${entry.key + 1}. \${entry.value}'),
+                  child: Text('${entry.key + 1}. ${entry.value}'),
                 ),
               ),
           const SizedBox(height: 12),
