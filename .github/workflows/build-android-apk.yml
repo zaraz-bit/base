@@ -63,10 +63,10 @@ jobs:
           marker = "  uses-material-design: true"
           assets = """  uses-material-design: true
 
-          assets:
-            - assets/catalogue/exercises.json
-            - assets/catalogue/muscles.json
-            - assets/catalogue/videos.json"""
+            assets:
+              - assets/catalogue/exercises.json
+              - assets/catalogue/muscles.json
+              - assets/catalogue/videos.json"""
           if "assets/catalogue/exercises.json" not in s:
               s = s.replace(marker, assets)
           p.write_text(s)
