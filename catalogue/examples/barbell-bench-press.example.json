@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "id": "example_barbell_bench_press",
+  "names": {
+    "en": "Barbell Bench Press",
+    "fa": "پرس سینه با هالتر",
+    "aliases_en": [
+      "Bench Press"
+    ],
+    "aliases_fa": [
+      "پرس سینه"
+    ]
+  },
+  "summary": {
+    "en": "A horizontal pushing exercise primarily targeting the pectoralis major.",
+    "fa": "حرکت فشاری افقی که عمدتاً عضلات سینه‌ای بزرگ را هدف قرار می‌دهد."
+  },
+  "muscles": {
+    "primary": [
+      "pectoralis_major"
+    ],
+    "secondary": [
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "deltoid_anterior"
+    ],
+    "stabilizers": [
+      "trapezius_middle",
+      "serratus_anterior"
+    ]
+  },
+  "equipment": [
+    "barbell",
+    "flat_bench",
+    "rack"
+  ],
+  "classification": {
+    "movement_pattern": "horizontal_push",
+    "exercise_type": "strength",
+    "difficulty": "intermediate",
+    "laterality": "bilateral",
+    "grip": "pronated"
+  },
+  "setup": {
+    "en": "Lie on the bench with eyes under the bar. Set feet firmly, maintain a stable upper back, and grip the bar slightly wider than shoulder width.",
+    "fa": "روی نیمکت دراز بکشید و چشم‌ها را زیر هالتر قرار دهید. پاها را محکم روی زمین بگذارید، بالاتنه را پایدار کنید و هالتر را کمی بازتر از عرض شانه بگیرید."
+  },
+  "execution": [
+    {
+      "en": "Unrack the bar and position it above the mid-chest with elbows extended but not forcefully locked.",
+      "fa": "هالتر را از پایه خارج کنید و بالای بخش میانی سینه قرار دهید؛ آرنج‌ها صاف باشند اما با فشار قفل نشوند."
+    },
+    {
+      "en": "Lower the bar under control toward the mid-to-lower chest while keeping wrists stacked over forearms.",
+      "fa": "هالتر را با کنترل به سمت بخش میانی تا پایینی سینه پایین بیاورید و مچ را در راستای ساعد نگه دارید."
+    },
+    {
+      "en": "Press the bar upward and slightly back toward the starting position without bouncing it off the chest.",
+      "fa": "هالتر را بدون ضربه‌زدن به سینه، به سمت بالا و کمی عقب به موقعیت شروع پرس کنید."
+    }
+  ],
+  "breathing": {
+    "eccentric": {
+      "en": "Inhale during the controlled lowering phase.",
+      "fa": "هنگام پایین‌آوردن کنترل‌شده هالتر دم بگیرید."
+    },
+    "concentric": {
+      "en": "Exhale as you press the bar upward. With very heavy loads, experienced lifters may use a brief brace through the sticking point; this requires appropriate training and should not become a prolonged breath hold.",
+      "fa": "هنگام پرس‌کردن هالتر به سمت بالا بازدم کنید. در وزنه‌های بسیار سنگین، ورزشکار باتجربه ممکن است تا عبور از نقطه سخت حرکت برای لحظه‌ای بریسینگ را حفظ کند؛ این کار به آموزش مناسب نیاز دارد و نباید به حبس طولانی نفس تبدیل شود."
+    },
+    "hold_or_bracing": {
+      "en": "Brace the trunk before the descent while keeping the rib cage and pelvis controlled.",
+      "fa": "پیش از پایین‌بردن هالتر، میان‌تنه را سفت کنید و وضعیت قفسه سینه و لگن را کنترل‌شده نگه دارید."
+    },
+    "notes": {
+      "en": "Breathing strategy should match load, experience and individual needs.",
+      "fa": "الگوی تنفس باید با وزنه، تجربه و شرایط فرد متناسب باشد."
+    }
+  },
+  "technique": {
+    "tempo": "Controlled descent; smooth press",
+    "range_of_motion": {
+      "en": "Lower to a comfortable chest touch while maintaining shoulder position; do not force depth through pain.",
+      "fa": "هالتر را تا تماس کنترل‌شده با سینه پایین بیاورید، بدون آنکه وضعیت شانه به‌هم بخورد؛ دامنه دردناک را به زور ادامه ندهید."
+    },
+    "alignment": [
+      {
+        "en": "Keep wrists generally stacked over elbows.",
+        "fa": "مچ‌ها را تا حد امکان در راستای آرنج نگه دارید."
+      },
+      {
+        "en": "Keep shoulder blades stable against the bench.",
+        "fa": "کتف‌ها را روی نیمکت پایدار نگه دارید."
+      }
+    ]
+  },
+  "coaching_cues": [
+    {
+      "en": "Keep your feet planted.",
+      "fa": "پاها را محکم روی زمین نگه دارید."
+    },
+    {
+      "en": "Control the lowering phase.",
+      "fa": "مرحله پایین‌بردن را کنترل کنید."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": {
+        "en": "Bouncing the bar off the chest.",
+        "fa": "ضربه‌زدن هالتر به سینه."
+      },
+      "correction": {
+        "en": "Use a controlled descent and a brief, gentle touch.",
+        "fa": "هالتر را کنترل‌شده پایین بیاورید و تماس را ملایم انجام دهید."
+      }
+    },
+    {
+      "mistake": {
+        "en": "Allowing wrists to fold backward.",
+        "fa": "خم‌شدن بیش از حد مچ به عقب."
+      },
+      "correction": {
+        "en": "Keep the bar positioned over the forearm.",
+        "fa": "هالتر را در راستای ساعد نگه دارید."
+      }
+    }
+  ],
+  "safety": [
+    {
+      "en": "Use correctly set safety arms or a competent spotter, especially when training alone or near failure.",
+      "fa": "به‌ویژه هنگام تمرین انفرادی یا نزدیک‌شدن به ناتوانی، از پایه‌های ایمنی با ارتفاع مناسب یا کمک‌یار آگاه استفاده کنید."
+    },
+    {
+      "en": "Stop if you experience sharp pain.",
+      "fa": "در صورت احساس درد تیز، حرکت را متوقف کنید."
+    }
+  ],
+  "regressions": [
+    "Dumbbell floor press",
+    "Machine chest press"
+  ],
+  "progressions": [
+    "Paused bench press",
+    "Tempo bench press"
+  ],
+  "variations": [
+    "Close-grip bench press",
+    "Incline barbell bench press"
+  ],
+  "media": {
+    "anatomical_3d": {
+      "available": false,
+      "assets": []
+    },
+    "real_video": {
+      "available": false,
+      "assets": []
+    },
+    "realistic_3d": {
+      "available": false,
+      "assets": []
+    },
+    "gallery": []
+  },
+  "sources": []
+}
