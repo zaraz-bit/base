@@ -10,7 +10,9 @@
     "muscles",
     "equipment",
     "classification",
-    "instruction",
+    "setup",
+    "execution",
+    "breathing",
     "media",
     "sources"
   ],
@@ -48,15 +50,7 @@
       }
     },
     "summary": {
-      "type": "object",
-      "properties": {
-        "en": {
-          "type": "string"
-        },
-        "fa": {
-          "type": "string"
-        }
-      }
+      "$ref": "#/$defs/bilingualText"
     },
     "muscles": {
       "type": "object",
@@ -278,6 +272,10 @@
     },
     "mediaCollection": {
       "type": "object",
+      "required": [
+        "available",
+        "assets"
+      ],
       "properties": {
         "available": {
           "type": "boolean"
